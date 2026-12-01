@@ -239,6 +239,7 @@
     },
     "fuly_home_marquee_yHx9Qr": {
       "type": "fuly-home-marquee",
+      "disabled": true,
       "name": "Fuly Home — Marquee",
       "settings": {
         "items": "KIDS DAYS | HASTA 20% OFF | KIDS DAYS | 20% OFF EN TODA LA TIENDA|KIDS DAYS | 20% OFF EN TODA LA TIENDA",
@@ -254,9 +255,9 @@
         "item_gap_mobile": 24,
         "item_gap_tablet": 24,
         "item_gap_desktop": 24,
-        "bg_color": "#1A1A1A",
-        "text_color": "#FFFFFF",
-        "star_color": "#F7CD47",
+        "bg_color": "#1a1a1a",
+        "text_color": "#ffffff",
+        "star_color": "#f7cd47",
         "heading_font": "inherit",
         "heading_font_picker": "assistant_n4",
         "body_font": "inherit",
