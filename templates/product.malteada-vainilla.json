@@ -54,6 +54,13 @@
             "per_serving_label": "por porción"
           }
         },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
         "suscripciones_fuly_kids_subscription_widget_zjE3VG": {
           "type": "shopify://apps/suscripciones-fuly-kids/blocks/subscription-widget/019d9283-612c-7442-85be-ea5df9b0babe",
           "settings": {
@@ -66,13 +73,6 @@
             "discount_badge_text_color": "",
             "benefit_icon_bg_color": "",
             "benefit_icon_check_color": ""
-          }
-        },
-        "variant_picker": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
           }
         },
         "quantity_selector": {
@@ -225,8 +225,8 @@
         "revie_reviews_por_whatsapp_app_block_G6FnFK",
         "fuly_highlights_cro",
         "price",
-        "suscripciones_fuly_kids_subscription_widget_zjE3VG",
         "variant_picker",
+        "suscripciones_fuly_kids_subscription_widget_zjE3VG",
         "quantity_selector",
         "buy_buttons",
         "fuly_delivery_cro",
@@ -313,6 +313,29 @@
           "settings": {
             "title": "Testimonios",
             "format": "1",
+            "car": true,
+            "car_d": "3",
+            "car_t": "2",
+            "car_m": "1",
+            "c1d": "3",
+            "c1t": "2",
+            "c1m": "1",
+            "c2d": "4",
+            "c2t": "3",
+            "c2m": "1",
+            "c3d": "4",
+            "c3t": "3",
+            "c3m": "2",
+            "c8d": "4",
+            "c8t": "2",
+            "c8m": "2",
+            "rad": 16,
+            "bn_big": 5,
+            "bn_row": 190,
+            "bn_gap": 16,
+            "mfull": true,
+            "mcta": "#15a75f",
+            "mctt": "#ffffff",
             "image": "1",
             "from": "2",
             "onlinephotos": "2",
@@ -320,6 +343,19 @@
             "title_size": 24,
             "title_pos": "center",
             "date": true,
+            "st5": "#f9c91f",
+            "st1": "#f9c91f",
+            "st2": "#f9c91f",
+            "st3": "#f9c91f",
+            "st8": "#f9c91f",
+            "tx1": "#121212",
+            "tx2": "#121212",
+            "tx3": "#121212",
+            "tx8": "#121212",
+            "bk1": "#ffffff",
+            "bk2": "#ffffff",
+            "bk3": "#ffffff",
+            "bk8": "#ffffff",
             "star_color": "#f7cd47",
             "size": 15,
             "back_color": "#ffffff",
@@ -346,10 +382,7 @@
             "label_sort_recent": "Más recientes",
             "label_sort_top": "Mejor puntuadas",
             "label_sort_old": "Más antiguas",
-            "label_response": "Respuesta de",
-            "label_stories_title": "Videos y fotos de clientes",
-            "stories_ring": "#25d366",
-            "label_wall_title": "Míralo en casas reales"
+            "label_response": "Respuesta de"
           }
         }
       },
